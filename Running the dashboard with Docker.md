@@ -76,7 +76,7 @@ $ flask init-db
 
 12. For each user you want to create, use `flask user create`.  
 ```
-flask user create glitch
+$ flask user create glitch
 ```  
 This will print a random temporary password for that user to the screen, which they will have to change when they sign in. You cannot manually assign passwords from this prompt.  
 You can also use the following commands here:  
